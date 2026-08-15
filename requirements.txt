@@ -1,0 +1,20 @@
+# StreamGrab — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+# Download engine. Streaming sites change frequently, so keep it updated:
+#   pip install --upgrade yt-dlp
+yt-dlp>=2025.11.12
+
+# ---------------------------------------------------------------------------
+# NOT pip-installable — install these separately (see README.md):
+#
+# 1. tkinter  — the GUI toolkit. Ships with Python on Windows/macOS.
+#               On Debian/Ubuntu:  sudo apt install python3-tk
+#
+# 2. ffmpeg   — required to merge separate video+audio streams and for
+#               audio extraction (the "Best" and "Audio only" presets).
+#
+# 3. Deno (or Node/QuickJS/Bun) — since yt-dlp 2025.11.12, a JavaScript
+#               runtime on PATH is required for full YouTube support.
+#               Deno is recommended and enabled by default.
+# ---------------------------------------------------------------------------
